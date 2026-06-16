@@ -1,0 +1,37 @@
+# Dependencies
+/vendor/
+composer.lock
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Application
+uploads/*
+!uploads/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Database
+*.sql
+!private/new_db.sql
+
+# Cache
+*.cache
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
