@@ -1,0 +1,15 @@
+# Configuration Database pour Développement Local
+# Utilisateurs XAMPP par défaut: root (pas de mot de passe)
+
+DATABASE_NAME=bunec_copies
+DATABASE_HOST=localhost
+DATABASE_PORT=3306
+DATABASE_USER=root
+DATABASE_PASSWORD=
+DATABASE_CHARSET=utf8mb4
+DATABASE_COLLATION=utf8mb4_unicode_ci
+
+# Pour changer l'utilisateur MySQL (optionnel):
+# CREATE USER 'bunec_dev'@'localhost' IDENTIFIED BY 'BunecDev2026!';
+# GRANT ALL PRIVILEGES ON bunec_copies.* TO 'bunec_dev'@'localhost';
+# FLUSH PRIVILEGES;
